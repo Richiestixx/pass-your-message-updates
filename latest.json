@@ -1,0 +1,14 @@
+{
+  "version": "0.6.0",
+  "base": 1,
+  "file": "pass-your-message-0.6.0.update",
+  "size": 2868611,
+  "sha256": "575bc39b9c8cb6d20854fcf1bd3b986b48f9f63292d7e716151dcb628f227558",
+  "page": "",
+  "news": [
+    "New versions arrive by themselves. The app fetches one quietly and uses it the next time you open it.",
+    "Ask your co-pilot to get the ATIS, for here or for where you are going. Controllers notice when your letter is out of date.",
+    "Tune the ATIS on your second radio and keep talking to the controller on the first.",
+    "Tell the ground crew \"we need five minutes\" and they wait."
+  ]
+}
