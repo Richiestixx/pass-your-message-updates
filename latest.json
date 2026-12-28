@@ -1,14 +1,15 @@
 {
-  "version": "0.6.0",
+  "version": "0.7.0",
   "base": 1,
-  "file": "pass-your-message-0.6.0.update",
-  "size": 2868611,
-  "sha256": "575bc39b9c8cb6d20854fcf1bd3b986b48f9f63292d7e716151dcb628f227558",
+  "file": "pass-your-message-0.7.0.update",
+  "size": 2890325,
+  "sha256": "1d45f20d0c012fa5c02e0c3964e3c9baa08c6e1cee3ee3ef2d7c46a50edbfa36",
   "page": "",
   "news": [
-    "New versions arrive by themselves. The app fetches one quietly and uses it the next time you open it.",
-    "Ask your co-pilot to get the ATIS, for here or for where you are going. Controllers notice when your letter is out of date.",
-    "Tune the ATIS on your second radio and keep talking to the controller on the first.",
-    "Tell the ground crew \"we need five minutes\" and they wait."
+    "Your co-pilot can do all the radio. Press \"Your co-pilot\" above the talk button, or say \"Co-pilot, you have the radio\".",
+    "The ground crew push you back themselves and turn you to face the taxiway. If GSX is running, they leave that to GSX.",
+    "It understands many more calls that were misheard, and your callsign almost always.",
+    "Auto-tune has a switch of its own, beside the frequency.",
+    "Fixed: after pressing \"Make the call\" twice, controllers could stop answering."
   ]
 }
