@@ -1,15 +1,15 @@
 {
-  "version": "0.7.0",
+  "version": "0.8.0",
   "base": 1,
-  "file": "pass-your-message-0.7.0.update",
-  "size": 2890325,
-  "sha256": "1d45f20d0c012fa5c02e0c3964e3c9baa08c6e1cee3ee3ef2d7c46a50edbfa36",
+  "file": "pass-your-message-0.8.0.update",
+  "size": 2927652,
+  "sha256": "954a93920f0cf06d86fe84e6105d5af20d3ee04fda7c3d23981d77d9c6e437c0",
   "page": "",
   "news": [
-    "Your co-pilot can do all the radio. Press \"Your co-pilot\" above the talk button, or say \"Co-pilot, you have the radio\".",
-    "The ground crew push you back themselves and turn you to face the taxiway. If GSX is running, they leave that to GSX.",
-    "It understands many more calls that were misheard, and your callsign almost always.",
-    "Auto-tune has a switch of its own, beside the frequency.",
-    "Fixed: after pressing \"Make the call\" twice, controllers could stop answering."
+    "There are aircraft around you. They land, taxi, park and leave, and they do what you hear the controllers tell them. Settings says who flies them and how many.",
+    "Or see the real flights that are in the air right now, live from the internet.",
+    "With FSLTL or AIG installed, they wear the colours of their airline.",
+    "Radar makes room between you and the others. It may slow you down, or take you further out if you are too high.",
+    "Tell the ground crew which way to face: \"face west\", or \"nose left\"."
   ]
 }
