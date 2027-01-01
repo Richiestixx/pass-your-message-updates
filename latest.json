@@ -1,15 +1,15 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "base": 1,
-  "file": "pass-your-message-0.8.0.update",
-  "size": 2927652,
-  "sha256": "954a93920f0cf06d86fe84e6105d5af20d3ee04fda7c3d23981d77d9c6e437c0",
+  "file": "pass-your-message-0.9.0.update",
+  "size": 3141253,
+  "sha256": "c9047e4b70d9003c5941f05ee979c8f53018b83c644d43322dac41e246dbfd09",
   "page": "",
   "news": [
-    "There are aircraft around you. They land, taxi, park and leave, and they do what you hear the controllers tell them. Settings says who flies them and how many.",
-    "Or see the real flights that are in the air right now, live from the internet.",
-    "With FSLTL or AIG installed, they wear the colours of their airline.",
-    "Radar makes room between you and the others. It may slow you down, or take you further out if you are too high.",
-    "Tell the ground crew which way to face: \"face west\", or \"nose left\"."
+    "Fixed: after a jump to a waypoint, or when the headset dropped out for a moment, the controllers could fall silent. Now the sound comes back by itself, and they carry on from your new place.",
+    "Ground tells you which way to face on the pushback, and the ground crew follow the painted lines to get you there.",
+    "Controllers offer the descent before your top of descent, and remind you if you fly past it.",
+    "The voices have grown up. Most of them sounded like students, and now they are anything from their twenties to their fifties.",
+    "You can hear where they are from: Scotland, Ireland, the north of England, the Midlands or America."
   ]
 }
